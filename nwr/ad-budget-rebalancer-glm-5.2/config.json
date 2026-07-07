@@ -1,0 +1,24 @@
+{
+  "google_dbm": {
+    "advertiser_id": "YOUR_GOOGLE_ADVERTISER_ID",
+    "user_id": "YOUR_GOOGLE_USER_ID",
+    "api_key": "YOUR_GOOGLE_API_KEY",
+    "oauth_token_ref": "path/to/google_oauth_token.json",
+    "partner_id": "YOUR_GOOGLE_PARTNER_ID"
+  },
+  "amazon_dsp": {
+    "advertiser_id": "YOUR_AMAZON_ADVERTISER_ID",
+    "user_id": "YOUR_AMAZON_USER_ID",
+    "api_key": "YOUR_AMAZON_API_KEY",
+    "oauth_token_ref": "path/to/amazon_oauth_token.json",
+    "region": "NA"
+  },
+  "rebalancer": {
+    "schedule_time": "18:00",
+    "timezone": "America/New_York",
+    "min_line_item_budget": 1.0,
+    "max_rebalance_share": 0.5,
+    "log_dir": "logs",
+    "mock_mode": true
+  }
+}

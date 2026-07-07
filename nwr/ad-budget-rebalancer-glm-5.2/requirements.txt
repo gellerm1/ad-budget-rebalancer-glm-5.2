@@ -1,0 +1,2 @@
+# Ad Budget Rebalancer — stdlib only, no third-party deps required.
+# (zoneinfo ships with Python 3.9+; on older Pythons install `tzdata`.)
